@@ -164,11 +164,12 @@ Get-ADUser serviceaccount | Select UserPrincipalName
 
 ## Support
 
-For detailed troubleshooting steps, see **LDAP_KERBEROS_DIAGNOSTIC_GUIDE.md**.
+For detailed troubleshooting steps, see [**LDAP_KERBEROS_DIAGNOSTIC_GUIDE.md**](https://github.com/una-tapa/LDAPKerberosDiagTool/blob/main/LDAP_KERBEROS_DIAGNOSTIC_GUIDE.md).
 
 ## About
 This LDAP Kerberos diagnostic tool was developed for the WebSphere Application Server Security (WASSEC) team to assist with troubleshooting Kerberos authentication issues in enterprise environments and developped with Bob (AI Assistant) 
 
 ## License
 This is a diagnostic tool for troubleshooting purposes. 
+
 
